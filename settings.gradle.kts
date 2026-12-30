@@ -26,3 +26,5 @@ rootProject.name = "movie_compose_mono_repo"
 include(":app")
 include(":feature")
 include(":core")
+include(":core:ui")
+include(":core:network")
